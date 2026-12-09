@@ -3,7 +3,7 @@
   <h1>Agy Powertools</h1>
   <p><strong>Antigravity 2.0 için yerel geliştirme ve üretkenlik eklentisi</strong></p>
   <p>13 arayüz dili, bağlam ve kullanım istatistikleri, çoklu hesap geçişi, kota tahmini, TUN'suz proxy, SSH / WSL2 ve üçüncü parti model alt ajanları</p>
-  <p>v2.19.18 | MIT License | Antigravity 2.33+ | Node.js &gt;= 22.13 | Windows / macOS / Linux</p>
+  <p>v2.20.0 | MIT License | Antigravity 2.39+ | Node.js &gt;= 22.13 | Windows / macOS / Linux</p>
   <p><strong>Türkçe</strong> | <a href="README_EN.md">English Documentation</a></p>
 </div>
 

@@ -3,7 +3,7 @@
   <h1>Agy Powertools</h1>
   <p><strong>Local enhancement plugin for Antigravity 2.0</strong></p>
   <p>13 UI languages, context and usage stats, multi-account switching, quota estimation, no-TUN proxy, multi-device sync, SSH and WSL2 support, third-party model subagents</p>
-  <p>v2.19.18 | MIT License | Antigravity 2.33+ | Node.js &gt;= 22.13 | Windows / macOS / Linux</p>
+  <p>v2.20.0 | MIT License | Antigravity 2.33+ | Node.js &gt;= 22.13 | Windows / macOS / Linux</p>
   <p><a href="README.md">简体中文</a> | <a href="docs/README_ZH_TW.md">繁體中文</a> | <strong>English</strong> | <a href="docs/README_FR.md">Français</a> | <a href="docs/README_JA.md">日本語</a> | <a href="docs/README_KO.md">한국어</a> | <a href="docs/README_DE.md">Deutsch</a> | <a href="docs/README_ES.md">Español</a> | <a href="docs/README_RU.md">Русский</a> | <a href="docs/README_VI.md">Tiếng Việt</a> | <a href="docs/README_PT_BR.md">Português (BR)</a> | <a href="docs/README_TR.md">Türkçe</a> | <a href="docs/README_TH.md">ไทย</a></p>
   <p>
     <a href="#screenshots">Screenshots</a> |
@@ -119,7 +119,7 @@ Powertools maintains two release channels, **Stable** and **Beta**, sharing the 
 
 | Item | Stable | Beta |
 | --- | --- | --- |
-| Version line | `v2.19.x` | `v2.20.0-beta.x` |
+| Version line | `v2.20.x` | `v2.21.0-beta.x` |
 | Default channel | Active on fresh install | Opt-in via Settings |
 | Release cadence | Steadier, focused on verified fixes and client compatibility | More frequent, introducing new features while they settle |
 | Recommended for | Daily work where predictable behavior matters | Testing upcoming features and sharing feedback |
@@ -130,13 +130,13 @@ Powertools maintains two release channels, **Stable** and **Beta**, sharing the 
 2. Change **Update channel** to **Beta** or **Stable**, then click **Check for updates** to install.
 3. Returning from Beta to Stable **does not force a downgrade**. The plugin stays on your current build until a newer Stable version is published. Switching channels preserves settings, saved accounts, and local usage history.
 
-### Features currently exclusive to v2.20 Beta
+### Highlights Graduated in v2.20.0 Stable
 
-The following features are currently available in `v2.20.0-beta.x` and will graduate to Stable after validation:
+The following features from the `v2.20.0-beta.x` cycle have graduated into `v2.20.0` Stable (upcoming experimental features will ship first in `v2.21.0-beta.x`):
 
 - **Workspace and offline previews**: Composer Git status and branch switcher bar (open workspace folder, search and switch local branches, inspect worktree checkouts, off by default); offline Office preview for `.xlsx`, `.csv`, `.tsv`, and `.docx` (off by default); local HTML preview in the built-in browser (off by default).
 - **AI helpers and external subagents**: Local **Claude Code CLI** backend for external subagents; unified multi-column provider, model, and reasoning-effort picker; composer prompt enhancer (`Alt+Shift+E` by default with custom hotkey recording and one-click restore, off by default); separate translation target language and custom sidebar title translation prompt.
-- **Quota planning and extra sources**: Local 7-day weekly quota pace line and daily budget guidance; offline quota snapshots, account notes, and click-to-open burn curves; configurable extra usage sources (toggle `agy` CLI merging, include local T3 Code Antigravity ACP sessions, and optionally include safety precheck models); actual response model and routing variant observation across stats and request events.
+- **Quota planning and extra sources**: Local 7-day weekly quota pace line and daily budget guidance; offline quota snapshots, account notes, and click-to-open burn curves; configurable extra usage sources (toggle `agy` CLI merging, include local T3 Code / Orca Antigravity ACP sessions, and optionally include safety precheck models); actual response model and routing variant observation across stats and request events.
 - **Themes, sync, and UI toggles**: Multi-theme custom CSS manager (4 built-in presets including `pixel-mascots`, per-theme `.css` files, and preset reset); WebDAV sync for non-secret settings, CSS themes, custom dictionaries, and account notes; macOS animation frame rate cap (15 to 60 FPS); sidebar creation-date prefixes, auto-expand main thinking blocks, auto-collapse MCP tool cards; curated companion extensions directory with local detection.
 
 ---
@@ -235,7 +235,7 @@ All options apply live across the 6 categorized tabs in **Powertools -> Settings
 
 | Setting | Default | Description |
 | --- | --- | --- |
-| Merge external usage sources | CLI on / others off | Merges `agy` CLI usage; Beta adds independent CLI toggle, local T3 Code ACP, and safety precheck models |
+| Merge external usage sources | CLI on / others off | Merges `agy` CLI usage; Beta adds independent CLI toggle, local T3 Code / Orca ACP, and safety precheck models |
 | Cost basis / Token unit / Currency | Standard / `K/M/B` / `USD` | Choose standard/promo rates, compact/Chinese units, and 16 currencies with live FX rates |
 | Context ring / Speed & stats | On | Context breakdown and speed dial with semantic, muted, or icon-only styles |
 | Composer quota indicator | Off | Displays `Auto`, `5h`, `Weekly`, or concentric `5h + Weekly` quota beside the context ring |
@@ -300,6 +300,8 @@ The extensions below are maintained and published independently by community aut
 
 - **[agy-supplier-models](https://github.com/holoiallo/agy-supplier-models)** (by [`@holoiallo`](https://github.com/holoiallo), [Releases](https://github.com/holoiallo/agy-supplier-models/releases)): Reuses Powertools custom provider settings to expose third-party models inside the native model selector for main-chat use and tool calling.
 - **[agy-colab-panel](https://github.com/cyscjl/agy-colab-panel)** (by [`@cyscjl`](https://github.com/cyscjl), [Releases](https://github.com/cyscjl/agy-colab-panel/releases)): Displays Google Colab CU balance and RAM/GPU usage inside Antigravity with keep-alive and auto-queue support.
+- **[agy-powertools-mods-windows-tray](https://github.com/Arcueid77/agy-powertools-mods-windows-tray)** (by [`@Arcueid77`](https://github.com/Arcueid77), [Releases](https://github.com/Arcueid77/agy-powertools-mods-windows-tray/releases)): Opt-in Windows x64 tray helper that hides minimized Antigravity windows to the system tray and restores them on demand.
+- **[agy-powertools-mods-agent-commander](https://github.com/buguoshixc/agent-commander)** (by [`@buguoshixc`](https://github.com/buguoshixc), [Releases](https://github.com/buguoshixc/agent-commander/releases)): Bridges locally installed ACP/CLI coding agents (DSH, Qoder Desktop/CLI, OpenCode, Gemini CLI) into Powertools Subagents and official MCP.
 
 **Build a companion extension**: See the [Companion Plugin Authoring Guide](docs/COMPANION_PLUGINS.md). New extensions should follow the `agy-powertools-mods-<slug>` directory and ID naming convention, install side by side under `~/.gemini/config/plugins/` without modifying Powertools files, mark injected DOM roots with `data-agy-ext-root`, and read shared theme CSS variables and provider metadata in read-only mode. Open a pull request adding your entry to `plugins/registry.json` to appear in the Settings directory.
 
@@ -307,7 +309,104 @@ The extensions below are maintained and published independently by community aut
 
 ## Changelog
 
-### v2.19.18
+### v2.20.0
+
+**Milestone Stable Release**
+- **Graduation** Brings the entire `v2.20.0-beta.1` through `beta.23` cycle to Stable: Antigravity 2.39.0 compatibility and quota support, local Claude Code CLI subagent backend with native zero-polling wakeup (#437), unified external Antigravity ACP discovery with per-account quota attribution, composer Git branch bar, offline Office and local HTML previews, multi-theme custom CSS manager, WebDAV non-secret sync, prompt enhancer, 7-day weekly quota pace line, model routing variant comparison, and curated companion extensions directory
+
+**New Features**
+- **i18n** Added an independent "Localize Antigravity native UI" (`localizeHostUi`) toggle to keep Antigravity native UI in English while applying the chosen language only to Powertools (#470, PR #471)
+- **ui** Added composer working border beam thickness control (PR #445), aligned the intent-prediction `[Tab]` badge and refresh icon (PR #451), and matched the Actual model row font size in Session Stats
+- **subagents** Exposed and forwarded `contextWindow` in external subagent MCP results (PR #426) and added Agent Commander ACP Bridge to the curated companion extensions directory (PR #466)
+
+**Fixes & Polish**
+- **perf** Cut `native-i18n.js` streaming overhead with O(1) translated-subtree tracking, skipping markdown bodies in `TreeWalker`, and disconnecting `MutationObserver` when host UI localization is English or off (#452)
+- **update** Replaced `cpSync`/`rmSync` on Windows for non-ASCII paths (#454, PR #456) and added retry backoff plus orphan temp cleanup on in-place backup rename (#461)
+- **external-agent** Expanded output budget and added recovery for Direct-API reasoning-model compaction truncation (#472, PR #473)
+- **sidebar** Locked running-group FIFO ordering and fixed keep-read item drops (PR #450)
+- **intent-predict** Improved Markdown-to-DOM transcript matching and mixed-step assistant reply extraction (#458)
+- **sidecar / ssh** Added ISO timestamps to `sidecar.log` status lines (#453), skipped launcher healing when disabled and added an Antigravity FAQ risk warning on auto-switch (#444), and extended SSH auth-failure backoff to 5 minutes with actionable `ssh-agent` guidance (#463)
+
+### v2.20.0-beta.23
+
+**Fixes & Polish**
+- **quota** Adapted to Antigravity 2.39.0 moving `retrieveUserQuotaSummary` from the conversation service to `core.cloudCodeService` (boolean argument) with Redux `modelQuotaApi` fallback, restoring Overview quota, composer quota indicator, and multi-account quota sync
+
+### v2.20.0-beta.22
+
+**Features**
+- **i18n** Localized all Antigravity v2.38+ start-screen greetings and all 5 persona cards across all 13 languages (#443)
+- **ui** Added an opt-in **Hide composer voice mode button** toggle in Settings -> Interface, off by default (#447)
+
+**Fixes & Polish**
+- **compat** Restored full compatibility with Antigravity 2.39.0 Closure-Compiler IIFE bundles via a Node 24-safe one-shot CDP scope bridge and trampoline hooks, keeping full backward compatibility with Antigravity 2.38.0 and earlier
+- **title-translator** Allowed auto-translating newly created pinned conversations instead of skipping all pinned threads (#420, #449)
+
+### v2.20.0-beta.21
+
+**Features**
+- **subagents** Built-in zero-polling native reactive wakeup via Antigravity official messaging when background workers finish, with `PreToolUse` authentic owner binding, `external_wait_workers` multi-worker batch aggregation, anti-duplicate and shutdown suppression, and automatic fallback where unsupported (#437)
+- **usage** Consolidated external Antigravity ACP sources under one unified toggle that auto-discovers local clients (T3 Code, Orca, Zed, OpenCode, etc., plus running process discovery and collapsible custom directories), supports per-source checkboxes, and reads local login emails offline to attribute usage to each Google account quota and multi-device sync
+
+**Fixes & Polish**
+- **ui** Streamlined **Merge extra usage sources** into 3 mutually exclusive switches with automatic migration from legacy T3 Code / Orca settings, and removed the redundant `sessionSearch` full-text search feature now covered natively by Antigravity 2.38.0 SQLite FTS5 search
+
+### v2.20.0-beta.20
+
+**Features**
+- **accounts** Added an **Account privacy masking** switch (**Settings -> Accounts & Quotas**) masking emails and names across the sidebar, switcher popover, auto-switch banners/toasts, and overview views, and refined Google AI Ultra 5x / 20x tier detection (PR #433)
+- **subagents** Locked configured external subagent models and effort levels by default to prevent main-chat overrides, added an opt-in **Allow main chat to override model & effort** toggle under **Settings -> Advanced -> Subagents**, and streamlined `Codex CLI` / `Claude Code` labels in the model picker (#422)
+- **updates** Added a zero-token `releases.atom` fallback when Beta update checks hit GitHub API `403 / 429` rate limits, validating release assets before prompting (#430)
+
+**Fixes & Polish**
+- **perf** Slimmed `/state` payloads and lazy-loaded per-turn tool details on demand (PR #425); single-walk capabilities, guarded unchanged active DB cache, and self-healed Boundary crashes (PR #429); skipped portal i18n scans, preserved V8 fast properties in compact decode, and unmounted closed QuickPopovers (PR #423)
+- **sidebar** Synced `/btw` side-question sub-rows with **Keep read** retention, single-row dismiss, and **Clear read**, preserving unread and read `/btw` items when opening their parent conversation (#442)
+- **explorer** Switched file reveal on Windows, macOS, and Linux to Electron native `revealInFilePicker`, eliminating antivirus false positives from PowerShell P/Invoke (#427)
+- **macos** Fixed macOS 15.2 arm64 multi-account switching and relaunch failures using portable BSD `ps -axww` and double-fork relaunching (#432)
+- **ui** Fixed React Error #310 from calling `useId` after an early return in `GeminiSparkleIcon` (#436), opted floating banners out of the `/onboarding` drag region (#441), hardened sidebar nav anchor placement for coexistence with third-party extensions such as `antigravity-pulse` (#434), and moved the prompt enhancer button outside the native primary button shell (PR #424)
+- **conversations** Fixed positional RPC payload arguments for `updateConversationAnnotations` and conversation deletion (#440), and deferred finalizing provisional summary skips and summary-to-title races to prevent idle re-translation loops (#438 / PR #439)
+- **subagents** Fixed external subagent streaming speed measurement by excluding Codex local tool time (PR #428), and preserved CRLF / LF line endings in direct-API `edit_file` on Windows (#435)
+
+### v2.20.0-beta.19
+
+**Features**
+- **context** Added an opt-in **Per-session context target** switch (**Settings -> System & Updates -> Context (Experimental)**, off by default) that adds a `Global / 256K / 500K / 1M` selector inside the composer context ring popover, strictly scoped by `cascadeId` so background Swarm workers stay untouched (#417)
+- **subagents** Added Companion Subagent Adapter Protocol v1 (`subagent-adapter.json` over NDJSON stdio) so community mods can plug Cursor CLI, Aider, OpenCode, or other local agents into Subagents and official MCP; zero auto-probe/auto-exec until explicitly trusted under **Plugins for Powertools** (see `docs/COMPANION_PLUGINS.md`, #406)
+- **usage** Added opt-in read-only Orca ACP usage tracking (**Settings -> Overview & Usage**) with protobuf field-7 workspace decoding and fixed orphaned external archive attribution (PR #413)
+
+**Fixes & Polish**
+- **windows** Hardened the Windows in-app updater to detach cleanly so the black `cmd.exe` window closes immediately, survive Antigravity 2.38+ `taskkill /T` via double-fork supervision, guard Node >= 22.13, and fall through failed candidates safely (PR #418)
+- **settings** Reserved a fixed slot for section reset buttons so toggling settings never causes layout shift across the Settings page
+
+### v2.20.0-beta.18
+
+**Bug Fixes**
+- **overview** Fixed React Hooks order crash (error `#310` blank screen) on cold start in Overview and Project Usage introduced in `v2.20.0-beta.17` (#412, PR #410, PR #419)
+- **subagents** Fixed >400-subagent signature cache self-eviction loop and Sidecar cache thrashing in long Swarm conversations (PR #411)
+- **accounts** Automatically quarantine chimera credential slots after deferred switches, reject outer-email vs JWT identity conflicts, and clarify the re-apply control as **Use current account** (#405)
+- **progress** Cleared stale `running` states after restart and marked completed blocking `notify_user` turns as `complete` on disk (#389)
+- **i18n** Allowed `custom-i18n.json` to override built-in Chinese entries and refined Git terminology (`Local Checkout`, `Worktree`, `Diff`) (#409)
+
+**UI & Experience Polish**
+- **sidebar** Aligned the sidebar Unread / Running monitor group typography, colors, horizontal padding, right-side chevron, and borderless spacing with the native Antigravity sidebar (#416)
+- **progress** Collapsed the recent tool activity trail by default in the task progress card even when no checklist tasks exist, expandable on click (PR #415)
+- **composer** Removed fixed truncation caps on the composer Git bar and matched the native `flex-wrap` responsive layout (PR #414)
+- **events** Preserved `App`, `CLI`, and `T3 Code` source labels verbatim across Overview and Request Events without accidental localization
+
+### v2.20.0-beta.17
+
+**Features**
+- **overview** Expandable routing variant comparison sub-rows in the model statistics table with exact variant drill-down to Request Events (#392, PR #402)
+- **composer** Native inline refresh button for composer intent prediction beside Tab when a suggestion is shown, and a subtle corner trigger while empty and idle (PR #404)
+- **plugins** Listed Antigravity Windows Tray in the companion extensions directory (PR #400)
+
+**Bug Fixes & Improvements**
+- **proxy** Fixed Windows standalone no-TUN proxy failing after upgrading to Antigravity v2.38 (#399)
+- **ssh** Fixed sustained high SSH remote traffic during large streaming chats and incomplete remote quota lookback windows (#398, PR #407)
+- **dashboard** Reduced usage dashboard transfer size and improved Request Events filtering speed on large histories (#387, PR #401)
+- **composer** Redacted credentials before truncating intent prediction context and isolated prediction caches per endpoint and API key (PR #404)
+
+### v2.20.0-beta.16
 
 **Localization & Menu Clarity**
 - Localized Antigravity v2.38 native Fork submenu items (`Fork in Current Folder`, `Fork in New Git Worktree`, and tooltips) across all 13 interface languages.
@@ -316,46 +415,32 @@ The extensions below are maintained and published independently by community aut
 **Docs & In-App Release Notes**
 - Added Thai (`docs/README_TH.md`) localized release notes support in **Settings -> About**, refreshed real-client screenshots across all 13 language guides, and added Stable vs Beta guidance along with a Companion Plugin Authoring Guide link.
 
-### v2.19.17
-
-**Reliability & Fixes**
-- Changed how the Windows in-app updater starts its background worker to reduce antivirus false positives (#382, #396).
-- Fixed Windows uninstall errors when a terminal or process holds the plugin folder: the uninstaller now moves out of the folder first, removes registrations before deleting files, and lists any locked remnants clearly.
-- Fixed Windows **Open with >** failing silently when launching VS Code or other Electron editors (#394).
-- Replaced periodic polling in sidebar title auto-translation with file and session event triggers to fix high idle CPU usage (#388); added chunked transfers and unchanged-data skips so the usage dashboard stays responsive on very large histories (#387, PR #386).
-- Restored hover tooltips on the native conversation outline rail when narrow layouts or an open Overview hide the built-in hover cards (#390).
-
-**Features & Improvements**
-- Added compact reset countdowns beneath each bar in the sidebar Quick Account Switcher and aligned offline timestamps to the email row (#393); added a **Hide Claude / GPT quota** toggle and quick icon button so multi-account views show Gemini 5-hour and weekly quotas side by side.
-
-### v2.19.16
-
-**Default Changes**
-- **Stage updates**, parallel search guidance, and context target overrides are now off by default for new installs and resets while keeping existing user configurations unchanged; removed the legacy bundled rules file.
-
-**New Features**
-- Added **Export as Markdown** (with optional tool summaries and thinking blocks, download or copy) and **Copy file path** to sidebar conversation context menus (#282, #361, PR #363).
-
-**Compatibility & Fixes**
-- Completed 13-language coverage for Antigravity v2.37 and v2.38 UI updates and fixed untranslated input placeholders and Settings lag (#349, #365, #384).
-- Added symlink-safe install/upgrade rollback (#336), fixed large-file paste/drop and dictation permissions (PR #343), added login-screen manual account recovery (#367), and fixed SSH remote speed/context stats (#373).
-- Filtered Pricing dynamically by available models and hid expired promo toggles, unified native search input styling, and hid finished unattributed subagents in Overview.
-
 <details>
-<summary>Earlier Stable releases (v2.19.0 - v2.19.15)</summary>
+<summary>Earlier Beta releases (v2.20.0-beta.1 - v2.20.0-beta.15)</summary>
 
-- **v2.19.15**: Adapted to Antigravity v2.38.0 sidebar layout changes (#338, #341, #360), added a Sidecar recovery button (#351), fixed Windows account-add (#369), truncated tool logs (#325), intent overlap (#366), and busy-state inline edits (#326); localized 13-language home greetings (PR #333) and fixed theme and GitLens compatibility (PR #328, #330, #339).
-- **v2.19.12 - v2.19.14**: Improved Windows hot-update process isolation with automatic rollback (#319); moved Windows credential probes off the main thread (#318) and reduced idle SSH sync traffic (#324); hardened active-account verification, deferred macOS switching, and mismatch warnings (PR #296, #300); added read-only stream-stall detection and 90-second silence notices (#297); fixed Linux X11 popover clipping (PR #236); added optional Codex quota badges in Overview (#316) and native context menus in the sidebar monitoring group (PR #302).
-- **v2.19.9 - v2.19.11**: Preserved the native conversation outline on narrow windows (#280); added Codex speed tiers for external subagents (PR #295); expanded composer context and speed popovers (#264) and added Overview cross-filtering and drill-down links (#275); improved proxy routing and update asset checks (#283, #291).
-- **v2.19.6 - v2.19.8**: Added 1-32 MiB large clipboard text paste conversion (PR #265); added quota-group targeting for auto-switch (#250); added the Avg TTFT column in Overview (PR #234) and an optional shared quota pool toggle (#237); improved large-history performance and background `/btw` tracking.
-- **v2.19.3 - v2.19.5**: Added Thai as the 13th UI language and expanded live FX display to 16 global currencies (PR #232); tightened background quota polling (#231); fixed PowerShell ConstrainedLanguage installs and Windows update verification (#210, PR #213); improved async subagent launches and unpriced model tracking (#182, #183).
-- **v2.19.0 - v2.19.2**: Added Stable/Beta channel switching, custom CSS editor (#184), automatic title translation (PR #175), project usage distribution, Linux SSH multi-account support (#170), sidebar running monitor group, and Windows direct-launch shortcuts (#168).
+- **v2.20.0-beta.15**: Switched Windows in-app updates to a static batch launcher with fallback to reduce AV false positives (#382, #396); fixed Windows locked-folder uninstall and Electron **Open with** (#394); cut idle CPU in sidebar title translation (#388), added chunked large-history transfers (#387), restored narrow-layout outline tooltips (#390), and added quick switcher countdowns, Hide Claude / GPT quota (#393), and 13-language routing variant tracking (PR #391).
+- **v2.20.0-beta.14**: Turned off stage updates, parallel search guidance, and context target overrides by default for new installs; added local Claude Code CLI subagents (PR #372), composer Git branch bar (PR #380), T3 Code ACP usage tracking (PR #335), offline quota snapshots and burn curves (#375), companion directory, copy file path, and Markdown export; completed Antigravity v2.37/v2.38 13-language coverage and fixed symlink upgrades and large-file paste (#336, PR #343, #367, #373).
+- **v2.20.0-beta.13**: Added Phase 1 WebDAV sync for non-secret settings, themes, dictionaries, and account notes (PR #331), unified multi-column model and reasoning picker, optional safety precheck tracking (#332), custom title translation prompts (PR #329), and 13-language home greetings (PR #333); adapted to Antigravity v2.38.0 sidebar layout and added a Sidecar recovery button (#338, #341, #351, #360).
+- **v2.20.0-beta.12**: Improved Windows hot-update process isolation with automatic rollback on interruption (#319); moved Windows credential probes off the main thread (#318); reduced idle SSH sync traffic (#324); added optional local Codex quota badges in Overview (#316); updated sidebar monitoring with native sizing, keep-read, and `/btw` sub-rows (#315, #317, #321); added built-in `pixel-mascots` CSS theme preset (#322).
+- **v2.20.0-beta.11**: Hardened active-account verification and deferred macOS switching until exit (PR #300); connected the sidebar monitoring group to native context menus (PR #302); added image and ephemeral flags for Codex subagents (#307); improved long-chat prediction (#306) and title translation (#304).
+- **v2.20.0-beta.10**: Fixed dark-mode styling mismatches in built-in CSS themes (#298); aligned multi-account views with the live login email and added mismatch warnings (PR #296); added read-only stream-stall detection and 90-second silence notices (#297); fixed Linux X11 frameless popover clipping (PR #236).
+- **v2.20.0-beta.9**: Added local 7-day weekly quota pace reference markers (#285); added one-click Markdown session export (#282); added customizable hotkeys for prompt enhancement (#292); added Codex speed tiers (PR #295); preserved the native conversation outline on narrow windows (#280).
+- **v2.20.0-beta.8**: Expanded composer context and speed popovers with collapsible subcategories, TTFT percentiles, and retry summaries (#264); added Overview cross-filtering, drill-down links, and side-by-side distribution cards (#275).
+- **v2.20.0-beta.7**: Split activity summary translation into its own toggle (#271); hardened translation caching and hover-for-original view (#266 - #270); improved proxy pooling, large clipboard paste handling (1-32 MiB, PR #265), analytics cache writes, and background `/btw` tracking.
+- **v2.20.0-beta.6**: Fixed false remote-SSH detection on local windows in Office preview, HTML preview, and prompt enhancement (PR #251); added quota-group targeting for auto-switch (#250); added a full-perimeter track to the composer quota halo (#254).
+- **v2.20.0-beta.5**: Improved Office preview performance on large spreadsheets and documents (#245); added incremental log parsing, TTFT percentiles, and an optional shared quota pool toggle for multi-device sync (#234, #237, PR #239).
+- **v2.20.0-beta.4**: Upgraded subagent model selection to a 3-column reasoning picker (#228); added built-in browser local HTML preview (#233), cache-hit sparklines (PR #230), separate translation target language (PR #221), and macOS animation FPS caps (PR #226).
+- **v2.20.0-beta.3**: Converted pasted local files over 20 MB into native mentions (PR #211); added auto-expand thinking blocks, auto-collapse MCP tool cards (#218), and sidebar creation-date prefixes (PR #216).
+- **v2.20.0-beta.2**: Tagged `App` vs `CLI` usage sources (#208); added manual OAuth code fallback for account login (#195); added composer prompt enhancer (PR #196) and offline Office preview (PR #164).
+- **v2.20.0-beta.1**: Introduced the multi-theme custom CSS manager with Default, Warm paper, and Morandi mineral presets, per-theme files, and preset reset.
 
 </details>
 
 <details>
-<summary>Historical releases (v2.10.0 - v2.18.0)</summary>
+<summary>Earlier Stable releases (v2.10.0 - v2.19.5)</summary>
 
+- **v2.19.3 - v2.19.5**: Added Thai as the 13th UI language and expanded live FX display to 16 global currencies (PR #232); tightened background quota polling (#231); fixed PowerShell ConstrainedLanguage installs and Windows update verification (#210, PR #213); improved async subagent launches and unpriced model tracking (#182, #183).
+- **v2.19.0 - v2.19.2**: Added Stable/Beta channel switching, custom CSS editor (#184), automatic title translation (PR #175), project usage distribution, Linux SSH multi-account support (#170), sidebar running monitor group, and Windows direct-launch shortcuts (#168).
 - **v2.18.0**: Launched external subagents (Powertools) delegating local repository tasks over MCP to local OpenAI Codex or custom providers with a docked pane and full workspace.
 - **v2.17.0 - v2.17.3**: Added thinking translation, composer intent prediction, 4-protocol custom providers, multi-device usage sync, local proxy auto-detection, long-paste `.txt` attachment, dual-ring quota indicator, 3D progress orb, and compaction accounting.
 - **v2.15.0 - v2.16.14**: Reorganized Settings into searchable tabs; merged `agy` CLI usage; added composer and sidebar border beams, titlebar quick overview, full-text search in native picker, dynamic **Open with >**, and 9 additional UI languages.
